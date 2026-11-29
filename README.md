@@ -22,6 +22,8 @@ https://www.neatf2p.com
 
 ## Differences From Open RSC's Core Framework
 
+There are several differences between Neat F2P and Core Framework. Changes tied to issue and merge request (MR) numbers exist because those MRs have not been merged and/or Open RSC has no timetable for putting them on their `stable` branch, so they had to be applied manually to the Neat F2P codebase.
+
 -   `server_name` is customized
 -   `member_world` = `false`
 -   `can_feature_membs` = `false`
@@ -39,7 +41,8 @@ https://www.neatf2p.com
   - `CF-3597` - Players mining in the wilderness can now be attacked by other players
   - `!3804` - Protect both players engaged in PvP combat from being attacked by NPCs if the other player retreats
   - `!4046` - Fix Draynor Village spider and rat spawns
-
+  - `!4112` - Stop AFK timer from waking the player
+  
 ## Tribute
 
 -   Logg, for helping with my questions
