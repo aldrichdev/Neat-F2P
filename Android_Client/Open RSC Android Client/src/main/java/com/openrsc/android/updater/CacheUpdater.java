@@ -221,7 +221,7 @@ public class CacheUpdater extends Activity {
             AlertDialog dialog = builder.create();
 
             // Load Neat F2P directly
-            selectServer("192.3.118.9", "43594"); 
+            selectServer("https://game.neatf2p.com", "43594");
         }
 
         @Override

@@ -11,7 +11,7 @@ allprojects {
 android {
     compileSdkVersion 31
     defaultConfig {
-        applicationId "com.openrsc.client"
+        applicationId "com.neatf2p.client"
         minSdkVersion 14
         targetSdkVersion 31
         multiDexEnabled false
